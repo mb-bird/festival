@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zasmia · 节日时光</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="在立体微缩世界里，重温圣诞、跨年烟花和记忆中的春节。">
+<link rel="icon" href="shared/mark.svg">
+<script src="shared/theme.js"></script>
+<link rel="stylesheet" href="shared/theme.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="festival.js"></script>
+<script defer src="shared/analytics.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><img src="shared/mark.svg" width="34" alt="">Zasmia</a><nav><a href="/">← 回到花园</a><button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换夜间主题">☾</button></nav></header>
+<main>
+  <section class="intro"><p class="eyebrow">THE LITTLE THINGS WE REMEMBER</p><h1>节日<span>时光</span></h1><p>雪落下来，烟花升上去，有些日子永远像第一次。</p></section>
+  <section class="experience" aria-label="3D 节日时光">
+    <div class="stage" id="stage">
+      <div class="scene-heading"><span id="scene-index">01 / 03</span><strong id="scene-name">圣诞雪村</strong><span id="scene-en">CHRISTMAS VILLAGE</span></div>
+      <canvas id="world" tabindex="0" aria-label="3D 微缩节日场景，拖动旋转，滚轮缩放，也可使用方向键"></canvas>
+      <div class="stage-guide"><span>↔ 拖动旋转</span><span>⊕ 滚轮 / 双指缩放</span><span>✦ 点击场景物件</span></div>
+      <div class="stage-tools"><button id="zoom-in" type="button" aria-label="放大">+</button><button id="zoom-out" type="button" aria-label="缩小">−</button><button id="reset-view" type="button" aria-label="重置视角" title="重置视角">⟲</button></div>
+      <p id="fallback" hidden>此设备未能启动 3D 渲染。请使用支持 WebGL 的浏览器。</p>
+    </div>
+    <aside class="scene-panel"><div><p class="eyebrow" id="scene-date">12.24 · CHRISTMAS EVE</p><h2 id="scene-title">等一场小雪</h2><p id="scene-story">围着亮起来的圣诞树，把礼物一件件摆好。摇一摇雪村，让雪花再下一次。</p></div>
+      <div class="actions"><button class="primary" type="button" id="primary-action">摇一摇雪景 <span>❄</span></button><button class="secondary" type="button" id="secondary-action">点亮彩灯 <span>✦</span></button></div>
+      <p class="status" id="status" role="status" aria-live="polite">点击树下的礼物，发现一句祝福。</p>
+      <div class="panel-foot"><span class="status-dot"></span> 3D 实时绘制 · 拖动探索</div>
+    </aside>
+  </section>
+  <div class="scene-picker" role="group" aria-label="选择节日场景">
+    <button class="scene-tab active" type="button" data-scene="christmas" aria-pressed="true"><span class="tab-icon">✳</span><span><strong>圣诞雪村</strong><small>雪花 · 礼物 · 彩灯</small></span><span class="arrow">↗</span></button>
+    <button class="scene-tab" type="button" data-scene="newyear" aria-pressed="false"><span class="tab-icon">✺</span><span><strong>跨年零点</strong><small>倒计时 · 城市烟花</small></span><span class="arrow">↗</span></button>
+    <button class="scene-tab" type="button" data-scene="spring" aria-pressed="false"><span class="tab-icon">福</span><span><strong>小时候的春节</strong><small>小院 · 灯笼 · 鞭炮</small></span><span class="arrow">↗</span></button>
+  </div>
+</main>
+<footer><span>© 2026 Zasmia</span><a href="https://zasmia.com/tree/">还有一棵平安夜的树 ↗</a></footer>
+</body>
+</html>
